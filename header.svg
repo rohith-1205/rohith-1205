@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230">
+  <!-- 🎨 Colors: purple → violet → sky blue -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8E2DE2"/>
+      <stop offset="50%" stop-color="#4A00E0"/>
+      <stop offset="100%" stop-color="#36BCF7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    /* ✨ Text fades + slides in, waves gently move */
+    .title { font: 700 52px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff;
+             animation: fadeUp 1s ease-out .2s backwards; }
+    .sub   { font: 500 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #E0F2FF;
+             letter-spacing: 1px; animation: fadeUp 1s ease-out .7s backwards; }
+    .wave1 { animation: drift 6s ease-in-out infinite alternate; }
+    .wave2 { animation: drift 8s ease-in-out infinite alternate-reverse; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drift  { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+  </style>
+
+  <!-- Waves at the bottom edge -->
+  <path class="wave2" fill="url(#bg)" opacity=".45"
+        d="M0 185 C 180 225, 360 150, 540 190 S 860 230, 1040 175 L1040 0 L0 0 Z"/>
+  <path class="wave1" fill="url(#bg)"
+        d="M0 170 C 200 140, 380 215, 560 180 S 880 145, 1040 190 L1040 0 L0 0 Z"/>
+
+  <!-- Text -->
+  <text class="title" x="500" y="88" text-anchor="middle">Hi, I'm Rohith 👋</text>
+  <text class="sub"   x="500" y="130" text-anchor="middle">Software &amp; Mobile Application Developer</text>
+</svg>
