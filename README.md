@@ -1,52 +1,156 @@
-👋 Hey, I'm Rohith
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%2C%20I'm%20Rohith%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%26%20Mobile%20Application%20Developer&descAlignY=58&descSize=18" alt="Header" />
+</p>
 
-Software and mobile application Developer | React | Flutter | MERN | n8n | Figma | Firebase | Python | ML 
-Focused on building clean, fast, and accessible web interfaces.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=React+%7C+Flutter+%7C+MERN+Stack+Developer;Automating+workflows+with+n8n+%E2%9A%A1;Designing+in+Figma%2C+shipping+with+Firebase;Python+%26+Machine+Learning+enthusiast;Building+clean%2C+fast+%26+accessible+UIs" alt="Typing SVG" />
+  </a>
+</p>
 
-🚀 What I’m Working On
+<p align="center">
+  <a href="mailto:rohithsivakumar1205@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/rohith-s-b0b30823b">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views" />
+</p>
 
-Learning React deeply (components, hooks, routing, state management)
+---
 
-Contributing to open-source frontend projects
+## 🧑‍💻 About Me
 
-Improving performance & responsive UI design
+I'm a **Software & Mobile Application Developer** who loves turning ideas into **clean, fast, and accessible** products — from responsive web apps to real-time mobile experiences and smart automation workflows.
 
-Building real-world projects to strengthen my portfolio
+```js
+const rohith = {
+  role:        "Software & Mobile Application Developer",
+  web:         ["React", "MERN Stack", "Tailwind CSS"],
+  mobile:      ["Flutter", "Dart", "Firebase"],
+  automation:  ["n8n", "API Integrations", "Workflow Design"],
+  design:      ["Figma", "UI/UX", "Mobile-First Layouts"],
+  dataAndAI:   ["Python", "Machine Learning", "SQL"],
+  currentGoal: "Ship impactful products & contribute to open source 🚀",
+};
+```
 
-Building real time mobile applications 
+---
 
-💡 Interests
+## 🚀 What I'm Working On
 
-UI/UX design & smooth user experiences
+| | Focus Area |
+|:-:|:--|
+| ⚛️ | **Mastering React** — components, hooks, routing & state management |
+| 📱 | **Real-time mobile apps** with Flutter & Firebase |
+| ⚡ | **Workflow automation** with n8n — connecting APIs, apps & AI |
+| 🌍 | **Open-source contributions** to frontend projects |
+| 🎯 | **Performance & responsive UI** optimization |
+| 🏗️ | **Real-world portfolio projects** end to end |
 
-Web accessibility & mobile-first layouts
+---
 
-Frontend tooling (Vite, Webpack)
+## 💡 Interests
 
-Flutter mobile applications (Dart)
+- 🎨 **UI/UX design** & smooth, delightful user experiences
+- ♿ **Web accessibility** & mobile-first layouts
+- 🔧 **Frontend tooling** — Vite, Webpack
+- 📲 **Flutter** cross-platform mobile development
+- 🤖 **Automation & AI workflows** with n8n
+- 🧩 **React-based** editors, dashboards & design tools
+- 🌐 **Open-source** communities
 
-Open-source communities
+---
 
-React-based editors, dashboards, and design tools
+## 🛠️ Tech Stack
 
-🛠️ Tech Stack
+**💻 Languages**
 
-Skills: React , Flutter , SQL , MongoDB , Firebase , Python , MERN , n8n
-Styling: Tailwind CSS, Bootstrap
-Tools: Git, GitHub, VS Code
-Learning: TypeScript, testing (Jest), frontend architecture
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-🎯 2025–2026 Goals
+**🌐 Frontend & Mobile**
 
-Make meaningful contributions to at least 2 open-source organisations
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-Build + publish React components
+**⚙️ Backend & Database (MERN)**
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-Improve problem-solving, testing & documentation skills
+**⚡ Automation, AI & Design**
 
-📬 Contact
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-Email: rohithsivakumar1205@gmail.com
+**🧰 Tools**
 
-LinkedIn: linkedin.com/in/rohith-s-b0b30823b
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+
+**📚 Currently Learning**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Frontend Architecture](https://img.shields.io/badge/Frontend_Architecture-8A2BE2?style=for-the-badge&logo=databricks&logoColor=white)
+
+---
+
+## 🎯 2025 – 2026 Goals
+
+- [ ] 🌍 Make meaningful contributions to **at least 2 open-source organisations**
+- [ ] 📦 Build & publish reusable **React components**
+- [ ] ⚡ Build and share production-ready **n8n automation workflows**
+- [ ] 🧠 Sharpen **problem-solving, testing & documentation** skills
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
+
+---
+
+## 📬 Let's Connect
+
+I'm always open to collaborating on **open-source projects**, **mobile apps**, **automation workflows**, or anything exciting in tech!
+
+<p align="center">
+  <a href="mailto:rohithsivakumar1205@gmail.com">
+    <img src="https://img.shields.io/badge/rohithsivakumar1205@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/rohith-s-b0b30823b">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" alt="Footer" />
+</p>
+
+<p align="center"><i>⭐ Thanks for visiting — have a great day! ⭐</i></p>
