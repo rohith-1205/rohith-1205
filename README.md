@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <a href="https://github.com/rohith-1205"><img src="./assets/header.svg" width="100%" alt="Hi, I'm Rohith - Software &amp; Mobile Application Developer" /></a>
+  <a href="https://github.com/rohith-1205"><img src="./header.svg" width="100%" alt="Hi, I'm Rohith - Software &amp; Mobile Application Developer" /></a>
 </p>
 
 <p align="center">
@@ -103,7 +103,7 @@ const rohith = {
 
 ---
 
-## 🎯 2025 – 2026 Goals
+## 🎯 2026 – 2027 Goals
 
 - [ ] 🌍 Make meaningful contributions to **at least 2 open-source organisations**
 - [ ] 📦 Build & publish reusable **React components**
