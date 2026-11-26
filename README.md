@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <a href="https://github.com/rohith-1205"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%2C%20I%27m%20Rohith&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20%26%20Mobile%20Application%20Developer&descAlignY=58&descSize=18" alt="Header" /></a>
+  <a href="https://github.com/rohith-1205"><img src="./assets/header.svg" width="100%" alt="Hi, I'm Rohith - Software &amp; Mobile Application Developer" /></a>
 </p>
 
 <p align="center">
@@ -103,7 +103,7 @@ const rohith = {
 
 ---
 
-## 🎯 2026 – 2027 Goals
+## 🎯 2025 – 2026 Goals
 
 - [ ] 🌍 Make meaningful contributions to **at least 2 open-source organisations**
 - [ ] 📦 Build & publish reusable **React components**
