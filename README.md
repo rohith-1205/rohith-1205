@@ -103,7 +103,7 @@ const rohith = {
 
 ---
 
-## 🎯 2025 – 2026 Goals
+## 🎯 2026 – 2027 Goals
 
 - [ ] 🌍 Make meaningful contributions to **at least 2 open-source organisations**
 - [ ] 📦 Build & publish reusable **React components**
