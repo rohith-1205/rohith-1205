@@ -36,7 +36,7 @@ I'm a **Software & Mobile Application Developer** and engineering student who tu
     <td width="50%" valign="top">
 
 **🎓 Education**<br/>
-B.Tech, Electrical & Computer Engineering<br/>
+B.Tech, Computer & Communication Engineering<br/>
 <sub>Amrita School of Engineering, Coimbatore</sub>
 
 **🔭 Building**<br/>
